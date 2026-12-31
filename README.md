@@ -15,6 +15,15 @@
 
 <p align="center"><sub>Free app · No ads · Android 8.0+<br>Needs ChatGPT Plus or Pro, or an API key</sub></p>
 
+<p align="center">
+  <a href="https://andy-ai.app/readme">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/media/read-dark.svg">
+      <img src="docs/media/read-light.svg" width="220" alt="Read in your language">
+    </picture>
+  </a>
+</p>
+
 <p align="center">English · <a href="docs/README.ko.md">한국어</a> · <a href="docs/README.ja.md">日本語</a> · <a href="docs/README.zh-CN.md">简体中文</a></p>
 
 <p align="center">

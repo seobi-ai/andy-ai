@@ -2,11 +2,11 @@
 
 <h1 align="center">Andy</h1>
 
-<h3 align="center">I turned my phone into an AI agent.</h3>
-
 <p align="center">
-  Andy lets AI run your Android phone.<br>
-  Just ask, and it uses your other apps for you.
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/media/intro-dark.svg">
+    <img src="docs/media/intro-light.svg" width="360" alt="I turned my phone into an AI agent. Andy lets AI run your Android phone. Just ask, and it uses your other apps for you.">
+  </picture>
 </p>
 
 <p align="center">

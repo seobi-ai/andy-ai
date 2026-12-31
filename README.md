@@ -80,9 +80,11 @@ Get consent before recording others.
 
 ### 1. Install the [APK](https://github.com/seobi-ai/andy-ai/releases/latest) (ARM64)
 
-- <b>If you're asked to scan the app,</b><br>choose to install without scanning.
-- <b>If the next window has no install button,</b><br>expand the small arrow or details.
-- <b>If Play Protect still blocks it,</b><br>turn app scanning off briefly, install Andy, and turn it back on right away.
+Google Play restricts AI from controlling your phone on its own, so you install the app file (APK) directly.
+
+- <b>If a Samsung Galaxy blocks it right away with only an OK button,</b><br>turn off <b>Auto Blocker</b> in Settings → Security and privacy, install Andy, and turn it back on right away.
+- <b>If you're asked to scan the app,</b><br>tap <b>Scan app</b>. Google checks Andy and shows you the result.
+- <b>If Play Protect blocks it,</b><br>open the Play Store, tap your profile → Play Protect → Settings, turn app scanning off briefly, install Andy, and turn it back on right away.
 
 > <b>Why is it blocked?</b><br>
 > Andy lets AI run your phone, so it uses a wide range of phone features, from screen control to notifications.<br>

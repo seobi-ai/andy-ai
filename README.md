@@ -149,3 +149,7 @@ After setup, it needs no computer or root.
 <sub>I built Andy for myself because I was worried about where my data goes.<br>
 It is an independent project inspired by OpenClaw and Hermes Agent, not affiliated with any service mentioned here.<br>
 Questions and bugs: <a href="https://github.com/seobi-ai/andy-ai/issues">Issues</a>. Website: <a href="https://andy-ai.app/en/">andy-ai.app/en</a></sub>
+
+<p align="center">
+  <a href="https://github.com/seobi-ai/andy-ai/releases/latest"><img src="docs/media/download-en.png" height="54" alt="Download APK"></a>
+</p>

@@ -140,3 +140,7 @@ Andy 会为你打开设置页面。
 <sub>我担心自己数据的去向，所以做了这个应用给自己用。<br>
 它是独立项目，灵感来自 OpenClaw 和 Hermes Agent，与文中提到的服务没有合作关系。<br>
 问题和 bug 请提交到 <a href="https://github.com/seobi-ai/andy-ai/issues">Issues</a>。 官网：<a href="https://andy-ai.app/zh/">andy-ai.app/zh</a></sub>
+
+<p align="center">
+  <a href="https://github.com/seobi-ai/andy-ai/releases/latest"><img src="media/download-zh.png" height="54" alt="下载 APK"></a>
+</p>

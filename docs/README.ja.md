@@ -141,3 +141,7 @@ Andyが画面を見て代わりに操作できるようになります。<br>
 <sub>自分のデータがどこへ行くのか心配で、自分用に作ったアプリです。<br>
 OpenClawとHermes Agentから着想を得た独立プロジェクトで、ここに出てくるサービスとは提携していません。<br>
 質問や不具合は<a href="https://github.com/seobi-ai/andy-ai/issues">Issues</a>へお寄せください。 公式サイト：<a href="https://andy-ai.app/ja/">andy-ai.app/ja</a></sub>
+
+<p align="center">
+  <a href="https://github.com/seobi-ai/andy-ai/releases/latest"><img src="media/download-ja.png" height="54" alt="APKをダウンロード"></a>
+</p>

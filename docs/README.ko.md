@@ -144,3 +144,7 @@ ChatGPT(Plus·Pro)로 로그인하거나 OpenAI, Claude API 키를 넣습니다.
 <sub>제 데이터가 어디로 가는지 걱정돼서 직접 만들어 쓰던 앱입니다.<br>
 OpenClaw와 Hermes Agent에서 영감을 받은 독립 프로젝트이며, 언급된 서비스와 제휴 관계가 아닙니다.<br>
 질문과 버그는 <a href="https://github.com/seobi-ai/andy-ai/issues">Issues</a>에 남겨 주세요. 홈페이지: <a href="https://andy-ai.app/">andy-ai.app</a></sub>
+
+<p align="center">
+  <a href="https://github.com/seobi-ai/andy-ai/releases/latest"><img src="media/download-ko.png" height="54" alt="APK 다운로드"></a>
+</p>
